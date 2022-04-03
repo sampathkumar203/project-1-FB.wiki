@@ -1,7 +1,8 @@
 # PROJECT PROPOSAL
 
-![image](https://user-images.githubusercontent.com/101611677/161445186-f095a569-9a0a-48c1-9c84-833740227a99.png)
 
 
 
  
+[FB PRJ1 PROP.docx](https://github.com/sampathkumar203/project-1-FB/files/8405361/FB.PRJ1.PROP.docx)
+
