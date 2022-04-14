@@ -21,6 +21,8 @@ Step 2: Getting unique labels. Labels = [Communication Device, Rectangle, Gadget
 
 Step 3: Final Output 
 
+https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/story%20board%20screen%20shot.png
+
 
 
 
