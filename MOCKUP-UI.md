@@ -1,0 +1,14 @@
+Mockup UI
+
+User can directly grab from the facebook by logging in, the image will be uploaded and google cloud vision will be applied, it will generate some labels, then generating link by combining several labels using images.google.com.
+
+Step 1: Generating labels from image using cloud vision api.
+
+
+
+
+Step 2 : Getting unique labels. Labels = [Communication Device, Rectangle, Gadget, Portable Communications Device, Grey, Mobile Phone, Font, Thumb etc]
+
+Step 3 : Final Output 
+
+
