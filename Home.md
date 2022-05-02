@@ -32,6 +32,9 @@ Similar Image Generator:
 
 [GitHub Code Repository](https://github.com/sampathkumar203/project-1-FB)
 
+1.2  GitHub Commit History
+
+IMAGES
 
 
 
