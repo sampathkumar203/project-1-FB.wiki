@@ -30,7 +30,7 @@ Similar Image Generator:
 
 1.1.  Code repository
 
-https://github.com/sampathkumar203/project-1-FB
+[GitHub Code Repository](https://github.com/sampathkumar203/project-1-FB)
 
 
 
