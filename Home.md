@@ -84,7 +84,7 @@ We faced an error at this point and were unable to find the root cause.
 
 But when uploading an Image from local system we were able to generate the labels but not link.
 
-
+![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/WhatsApp%20Image%202022-05-03%20at%2012.41.14%20AM.jpeg)
 
 
 ## Youtube Link:
