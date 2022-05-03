@@ -46,9 +46,8 @@ Once the labels are generated, we use those labels to generate a URL and store t
 2. Create a GAE project to deploy in google cloud.
 3. Update website URLs in Facebook Developer space to get the access to facebook application.
 4. Choose the image from the facebook
-5. Uploads the image to google cloud datastore.
-6. Cloud Vision API to process the Image and generates the labels.
-7. Using the labels, generate the appriopriate image url.
+5. Cloud Vision API to process the Image and generates the labels.
+6. Using the labels, generate the appriopriate image url and store it i datastore.
 
 
 ## 3. Faceboook Developer Space:
