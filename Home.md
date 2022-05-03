@@ -79,6 +79,10 @@ Similar Image Generator:
 
 ![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/Screen%20Shot%202022-05-02%20at%206.59.07%20PM.png)
 
+2.2.6. the image will be sent to Google Cloud vision API to generate Labels along with scores. Whichever labels return a score of more than 75% will be sent to Google Datastore along with ImageID and ImageUrl.
+
+
+
 
 
 
