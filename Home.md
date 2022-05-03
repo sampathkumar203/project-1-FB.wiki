@@ -54,7 +54,14 @@ Once the labels are generated, we use those labels to generate a URL
 
 ## 3. Faceboook Developer Space:
 
+We need to create an app in facebook developer space and make the app deployment live to access it from GAE Deployment URL.
+Once GAE project is deployed to Google Cloud, we have to update the url in Fb developer space.
 
+![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/Screen%20Shot%202022-05-03%20at%2012.00.53%20AM.png)
+
+## 4. Google Cloud Services. Google cloud storage & Datastore
+
+We need to create a new bucket to upload and store the images in Google cloud storage.
 
 ## 2. Demonstration of Application working:
 
