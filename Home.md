@@ -89,7 +89,7 @@ But when uploading an Image from local system we were able to generate the label
 
 ## Youtube Link:
 
-Link
+Link:- https://youtu.be/8eC2_XJzUkk
 
 
 ## Analytics Report:
