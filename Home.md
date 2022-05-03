@@ -5,8 +5,8 @@ In this project, We use Facebook developer space to create a web app that can be
 
 After deploying Google App Engine Standard Java Project to google cloud, we will update our application access url in facebook developer space to grant public access.
 
-Our GAE project accesses photos from Facebook profile, sends them to Google Cloud Datastore and further sends to Cloud Vision API for processing.
-Once the labels are generated, we use those labels to generate a URL 
+Our GAE project accesses photos from Facebook profile, sends them to Google Cloud Vision API for processing.
+Once the labels are generated, we use those labels to generate a URL and store them in Datastore.
 
 
 
@@ -16,10 +16,9 @@ Once the labels are generated, we use those labels to generate a URL
 2. Workflow
 3. Facebook Developer Space
 4. Google Cloud datastore
-5. GAE Project 
-6. Application Demonstration
-7. Youtube
-8. Analytics Report
+5. Application Demonstration
+6. Youtube
+7. Analytics Report
 
 
 ## 1.DESCRIPTION
@@ -63,17 +62,28 @@ Once GAE project is deployed to Google Cloud, we have to update the url in Fb de
 
 We need to create a new bucket to upload and store the images in Google cloud storage.
 
-## 2. Demonstration of Application working:
+![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/Screen%20Shot%202022-05-02%20at%2011.00.09%20PM.png)
 
-  2.1 Home Page Of The Application
+![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/Screen%20Shot%202022-05-03%20at%2012.10.47%20AM.png)
+
+![]( https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/image.png)
+
+
+## 5. Application Demonstration : 
+
+  5.1 Home Page Of The Application
 
 ![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/homepage.png)
 
-  2.2 Choose an Image from Facebook
+  5.2 Choose an Image from Facebook
 
 ![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/Screen%20Shot%202022-05-02%20at%206.59.07%20PM.png)
 
-2.2.6. the image will be sent to Google Cloud vision API to generate Labels along with scores. Whichever labels return a score of more than 75% will be sent to Google Datastore along with ImageID and ImageUrl.
+We faced an error at this point and were unable to find the root cause.
+ 
+
+
+  5.3 The image will be sent to Google Cloud vision API to generate Labels along with scores. Whichever labels return a score of more than 75% will be sent to Google Datastore along with ImageID and ImageUrl.
 
 
 ![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/Screen%20Shot%202022-05-02%20at%2010.36.39%20PM.png)
@@ -81,23 +91,6 @@ We need to create a new bucket to upload and store the images in Google cloud st
 
 ![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/Screen%20Shot%202022-05-02%20at%2010.37.03%20PM.png)
 
-
-## 3. Google App Engine
-
-Dashboard:
-![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/Screen%20Shot%202022-05-02%20at%2011.00.09%20PM.png)
-
-
-
-## 4.JAVA CODE DOCUMENTATION
-
-Java Doc: Click Here
-
-## 5. Youtube
-
-Link
-
-## Analytics Report
 
 
 
