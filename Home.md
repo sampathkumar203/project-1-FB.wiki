@@ -39,16 +39,34 @@ Similar Image Generator:
 
 1.3 JAVA CLASS:-
 
-   1.3.1
+ 1.3.1 CloudVision.Java - This class performs the following task: 
+    1) Invokes Cloud vision API and fetches the labels for the images retrieved from Facebook.
+    2) Store and retrieve image_ID, image_URL, and the labels to/from the Datastore.
 
-   1.3.2
+1.3.2 getImages.Java - This servlet is used to create google images search link using the label:
+    1) All the labels are retrieved first and then concatenated.
+    2) Then google search link is created and shown as the final output.
   
 1.4 JSP Files:-
    
-   1.4.1
+   1.4.1 home.JSP
+    1) Provides an interface to select images either from Facebook or upload from the local file system.
+    2) If the user selects an image from Facebook, then pass the selected image will be sent to the 
+    servlet for processing.                                                  
+    3) Upload the file from the local file system to the blob store and invoke the "Upload" servlet 
+    for processing. 
+
 
 
    1.4.2
+   
+   1.4.2 label.JSP - share an image to your Facebook account -
+    
+    1) Display the response from the servlet containing the image and the corresponding labels 
+    from CloudVision.
+    2) Using the label to get similar images.
+     
+
 
 ## 2. Demonstration of Application working:
 
@@ -56,6 +74,11 @@ Similar Image Generator:
 
 
 ![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/homepage.png)
+
+  2.2 Choose an Image from Facebook
+
+
+
 
 
   
