@@ -77,6 +77,8 @@ Similar Image Generator:
 
   2.2 Choose an Image from Facebook
 
+![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/Screen%20Shot%202022-05-02%20at%206.59.07%20PM.png)
+
 
 
 
