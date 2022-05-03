@@ -34,7 +34,7 @@ Once the labels are generated, we use those labels to generate a URL and store t
 
 1.3 Important Files & Classes:-
 
-1.3.1 CloudVision.Java - This Java class hits Cloud vision API and fetches the labels for the image that are retrieved from Facebook. Stores and retrieves image_ID, image_URL, and the labels to/from the Datastore.
+1.3.1 CloudVision.Java - This Java class hits Cloud vision API to fetches the labels for the image that are retrieved from Facebook. Stores and retrieves image_ID, image_URL, and the labels to/from the Datastore.
 
 1.3.2 getImages.Java - This servlet is used to create google images search link using the labels. All the labels are retrieved first and then concatenated. 
    
