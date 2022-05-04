@@ -75,16 +75,23 @@ We need to create a new bucket to upload and store the images in Google cloud st
 ![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/choose%20facebook.png)
   5.2 Choose an Image from Facebook
 
-![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/Screen%20Shot%202022-05-02%20at%206.59.07%20PM.png)
+![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/facebook%20Images.png)
 
-We faced an error at this point and were unable to find the root cause.
- 
-![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/Screen%20Shot%202022-05-03%20at%2012.25.12%20AM.png).
+  5.3 Select Click Here option to select the Image
+I
+mage
+  
+  5.4 After Selecting the Image it will redirect to the next page 
+Image
 
-But when uploading an Image from local system we were able to generate the labels but not link.
+  5.5 Labels will be generated to the respected image with a button "Get Link"
+Image
 
-![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/WhatsApp%20Image%202022-05-03%20at%2012.41.14%20AM.jpeg)
-
+  5.6 When we click "Get link" button it will redirects to the page with the reespected  generated link.
+Image
+  
+  5.7 When we select the link it will take us to Respected Google page
+Image
 
 ## 6.Youtube Link:
 
