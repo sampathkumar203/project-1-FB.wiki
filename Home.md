@@ -85,7 +85,8 @@ mage
 Image
 
   5.5 Labels will be generated to the respected image with a button "Get Link"
-Image
+
+![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/selected%20img.png)
 
   5.6 When we click "Get link" button it will redirects to the page with the reespected  generated link.
 Image
