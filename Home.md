@@ -77,21 +77,15 @@ We need to create a new bucket to upload and store the images in Google cloud st
 
 ![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/facebook%20Images.png)
 
-  5.3 Select Click Here option to select the Image
-I
-mage
-  
-  5.4 After Selecting the Image it will redirect to the next page 
-Image
-
-  5.5 Labels will be generated to the respected image with a button "Get Link"
+  5.3 Labels will be generated to the respected image with a button "Get Link"
 
 ![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/selected%20img.png)
 
-  5.6 When we click "Get link" button it will redirects to the page with the reespected  generated link.
-Image
+  5.4 When we click "Get link" button it will redirects to the page with the reespected  generated link.
+
+![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/url.png)
   
-  5.7 When we select the link it will take us to Respected Google page
+  5.5 When we select the link it will take us to Respected Google page
 
 ![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/op1.png)
 
