@@ -72,8 +72,7 @@ We need to create a new bucket to upload and store the images in Google cloud st
 
   5.1 Home Page Of The Application
 
-![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/homepage.png)
-
+![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/choose%20facebook.png)
   5.2 Choose an Image from Facebook
 
 ![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/Screen%20Shot%202022-05-02%20at%206.59.07%20PM.png)
