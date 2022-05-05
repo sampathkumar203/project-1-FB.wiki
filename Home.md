@@ -95,6 +95,10 @@ Link:- https://youtu.be/eDc0FlHMPqE
 
 ## 7.Analytics Report:
 
+https://github.com/sampathkumar203/project-1-FB/blob/main/GAR_Samp.docx
+
+
+
 
 
 
