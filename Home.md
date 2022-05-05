@@ -59,7 +59,7 @@ Once GAE project is deployed to Google Cloud, we have to update the url in Fb de
 
 ## 4. Google Cloud Services. Google cloud storage & Datastore
 
-We need to create a new bucket to upload and store the images in Google cloud storage.
+All the Images that were retrieved from facebook for which cloud vision generates labels and link will be uploaded to Google Datastore along with Facebook Image ID, Image URL and labels generated for that Image.
 
 ![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/Screen%20Shot%202022-05-02%20at%2011.00.09%20PM.png)
 
@@ -77,16 +77,15 @@ We need to create a new bucket to upload and store the images in Google cloud st
 
 ![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/facebook%20Images.png)
 
-  5.3 Labels will be generated to the respected image with a button "Get Link"
+  5.3 Labels will be generated to the respected image along with a button "Get Link"
 
 ![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/selected%20img.png)
 
-  5.4 When we click "Get link" button it will redirects to the page with the reespected  generated link.
+  5.4 When we click "Get link" button it will redirect to another page with the respected google link.
 
 ![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/url.png)
   
-  5.5 When we select the link it will take us to Respected Google page
-
+  5.5 When we select the link it will take us to the Google Image search page with results based on the link.
 ![](https://github.com/sampathkumar203/project-1-FB/blob/main/IMAGES/op1.png)
 
 ## 6.Youtube Link:
